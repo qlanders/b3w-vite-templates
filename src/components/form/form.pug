@@ -1,0 +1,17 @@
+mixin form(data)
+    section.form&attributes(attributes)
+        h3.form__title Авторизация
+        form.form__form
+            .form__group
+                label.form__label(for='email') E-mail
+                input.form__input(type='email', id='email', name='email' required='', autocomplete='on', placeholder='name@name.name')
+            .form__group
+                label.form__label(for='password') Пароль
+                input.form__input(type='password', id='password', name='password' required='', autocomplete='off', placeholder='**************')
+                button.form__button-password(type='button', data-toggle-password='')
+                    include ../../assets/svg/eye-icon.svg
+
+            button.form__button
+                span Войти
+                include ../../assets/svg/next.svg
+

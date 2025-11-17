@@ -1,0 +1,9 @@
+{
+  "jsxSingleQuote": true,
+  "arrowParens": "always",
+  "singleAttributePerLine": true,
+  "trailingComma": "es5",
+  "singleQuote": true,
+  "bracketSpacing": true,
+  "editorconfig": true
+}

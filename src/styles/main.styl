@@ -1,0 +1,175 @@
+@import "modern-normalize/modern-normalize.css"
+
+@font-face {
+    font-family: 'Fira Sans';
+    src: url('../assets/fonts/FiraSans-ExtraBold.woff2') format('woff2'),
+        url('../assets/fonts/FiraSans-ExtraBold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Fira Sans';
+    src: url('../assets/fonts/FiraSans-Light.woff2') format('woff2'),
+        url('../assets/fonts/FiraSans-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Fira Sans';
+    src: url('../assets/fonts/FiraSans-Regular.woff2') format('woff2'),
+        url('../assets/fonts/FiraSans-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Fira Sans';
+    src: url('../assets/fonts/FiraSans-SemiBold.woff2') format('woff2'),
+        url('../assets/fonts/FiraSans-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Fira Sans';
+    src: url('../assets/fonts/FiraSans-Bold.woff2') format('woff2'),
+        url('../assets/fonts/FiraSans-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Fira Sans';
+    src: url('../assets/fonts/FiraSans-Thin.woff2') format('woff2'),
+        url('../assets/fonts/FiraSans-Thin.woff') format('woff');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Fira Sans';
+    src: url('../assets/fonts/FiraSans-ExtraLight.woff2') format('woff2'),
+        url('../assets/fonts/FiraSans-ExtraLight.woff') format('woff');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Fira Sans';
+    src: url('../assets/fonts/FiraSans-Medium.woff2') format('woff2'),
+        url('../assets/fonts/FiraSans-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Fira Sans';
+    src: url('../assets/fonts/FiraSans-Black.woff2') format('woff2'),
+        url('../assets/fonts/FiraSans-Black.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root
+    font-family 'Fira Sans', Arial, sans-serif
+    line-height 1.5
+    font-weight 400
+    color-scheme normal
+    font-synthesis none
+    text-rendering optimizeLegibility
+    -webkit-font-smoothing antialiased
+    -moz-osx-font-smoothing grayscale
+    --color-white #FFFFFF
+    --color-font #444444
+    --color-low-blue #C1C9D4
+    --color-red #E41F26
+    --color-blue #5EA4FF
+    --color-blue-accent #296FCC
+
+*
+    scrollbar-width thin
+
+html,
+body
+    color var(--color-font)
+
+body
+    position relative
+    display flex
+    flex-direction column
+    min-height 100svh
+    background url(/background-login-xs.png) center center / cover no-repeat
+
+@media only screen and (min-width: 425px) {
+    body {
+        background-image url(/background-login-sm.png)
+    }
+}
+
+@media only screen and (min-width: 1024px) {
+    body {
+        background-image url(/background-login.png)
+    }
+}
+
+main
+    display flex
+    flex-direction column
+    flex 1 1
+    align-items center
+    justify-content center
+    gap 48px
+
+svg
+    display block
+    height auto
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button
+    -webkit-appearance none
+
+input[type='number']
+    -moz-appearance textfield
+
+a,
+a:hover,
+a:active,
+a:focus,
+a:visited
+    color var(--color-main)
+
+.wrapper
+    width 100%
+    max-width 480px
+    min-width 320px
+    padding-inline 10px
+
+h1, h2, h3, h4, h5, h6
+    font-weight 700
+    line-height 1.2
+
+h1
+    font-weight 900
+    text-align center
+    text-transform uppercase
+    letter-spacing 0.1em
+    color: #333333
+    margin 0
+    padding-inline 10px
+
+h3
+    font-weight 700
+    font-size 24px
+
+@require "../components/form/form.styl"

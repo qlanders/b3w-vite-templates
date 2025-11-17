@@ -1,0 +1,71 @@
+.form
+    background var(--color-white)
+    border-radius 24px
+    padding 48px
+    display flex
+    flex-direction column
+    gap 36px
+    width 100%
+
+    &__title
+        margin 0
+
+    &__form
+        display flex
+        width 100%
+        flex-direction column
+        gap 24px
+
+    &__group
+        position relative
+
+    &__label
+        font-size 18px
+        margin-bottom 12px
+        line-height 1
+        display block
+
+    &__input
+        width 100%
+        border 1px solid var(--color-low-blue)
+        border-radius 12px
+        padding 24px
+        appearance none
+        font-size 18px
+        &::placeholder
+            color var(--color-low-blue)
+        &:focus
+            outline none
+
+    &__button-password
+        position absolute
+        right 24px
+        bottom 24px
+        display block
+        padding 0
+        margin 0
+        appearance none
+        border none
+        background transparent
+        cursor pointer
+        color var(--color-low-blue)
+
+    &__button
+        display flex
+        justify-content space-between
+        align-items center
+        color var(--color-white)
+        padding 24px
+        background var(--color-blue)
+        user-select none
+        cursor pointer
+        border none
+        border-radius 12px
+        margin-top 24px
+        transition background .1s ease-in-out
+        font-size 22px
+        font-weight 400
+        &:hover,
+        &:active
+            background var(--color-blue-accent)
+
