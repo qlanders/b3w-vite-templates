@@ -1,5 +1,10 @@
+# Установить обработку текстовых файлов
+* text=auto
+
+# Принудительно использовать LF для текстовых файлов
 * text eol=lf
 
+# Бинарные файлы изображений
 *.png binary
 *.jpg binary
 *.jpeg binary
@@ -11,14 +16,17 @@
 *.epub binary
 *.mp3 binary
 
-*.ttf   binary
-*.eot   binary
-*.otf   binary
-*.woff  binary
+# Бинарные файлы шрифтов
+*.ttf binary
+*.eot binary
+*.otf binary
+*.woff binary
 *.woff2 binary
 
-.eslintrc     text
-.editorconfig  text
+# Конфигурационные файлы
+.eslintrc text
+.editorconfig text
 
-*.md         text
-*README*     text
+# Документация
+*.md text
+README* text
