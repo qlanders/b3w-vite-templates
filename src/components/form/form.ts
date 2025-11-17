@@ -13,7 +13,7 @@ export default () => {
             togglePassword.style.color = 'var(--color-font)';
         } else {
             passwordField.type = 'password';
-            togglePassword.style.color = 'var(--color-low-blue)';
+            togglePassword.style.removeProperty('color');
         }
     };
 
