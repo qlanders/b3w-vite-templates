@@ -1,11 +1,14 @@
 .form
     background var(--color-white)
-    border-radius 24px
-    padding 48px
+    border-radius 18px
+    padding 24px
     display flex
     flex-direction column
     gap 36px
     width 100%
+    @media only screen and (min-width 425px)
+        padding 48px
+        border-radius 24px
 
     &__title
         margin 0
