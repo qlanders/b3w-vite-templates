@@ -8,7 +8,6 @@ export default defineConfig({
         vituum(),
         pug({
             locals: {
-                siteName: 'AIVideo',
                 currentYear: new Date().getFullYear(),
                 pages: [{ name: 'Главная', url: 'index.html' }],
                 config: JSON.parse(readFileSync('./src/data/data.json', 'utf8')),

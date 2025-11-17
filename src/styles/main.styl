@@ -110,18 +110,10 @@ body
     flex-direction column
     min-height 100svh
     background url(/background-login-xs.png) center center / cover no-repeat
-
-@media only screen and (min-width: 425px) {
-    body {
+    @media only screen and (min-width: 425px)
         background-image url(/background-login-sm.png)
-    }
-}
-
-@media only screen and (min-width: 1024px) {
-    body {
+    @media only screen and (min-width: 1024px)
         background-image url(/background-login.png)
-    }
-}
 
 main
     display flex
@@ -130,6 +122,7 @@ main
     align-items center
     justify-content center
     gap 48px
+    padding-block 12px
 
 svg
     display block
@@ -167,6 +160,10 @@ h1
     color: #333333
     margin 0
     padding-inline 10px
+    font-size 24px
+
+    @media only screen and (min-width 425px)
+        font-size 32px
 
 h3
     font-weight 700
