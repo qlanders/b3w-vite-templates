@@ -5,10 +5,14 @@ export default () => {
 
     if (!passwordField || !togglePassword) return;
 
+    let isPasswordVisible = false;
+
     const toggleHandler = (e: MouseEvent) => {
         e.preventDefault();
 
-        if (passwordField.type === 'password') {
+        isPasswordVisible = !isPasswordVisible;
+
+        if (isPasswordVisible) {
             passwordField.type = 'text';
             togglePassword.style.color = 'var(--color-font)';
         } else {
