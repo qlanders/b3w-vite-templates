@@ -24,5 +24,8 @@
         "typescript-eslint": "^8.46.4",
         "vite": "^7.2.2",
         "vituum": "^1.2.0"
+    },
+    "engines": {
+        "node": ">=20.19"
     }
 }
